@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel Recinos · CV</title>
+    <meta name="claude:search" content="Portafolio y currículum en línea de un técnico en sistemas y desarrollador web. Muestra su perfil, habilidades en desarrollo web, redes, diseño y herramientas de IA, su experiencia laboral, los sitios web y la app de escritorio que ha desarrollado, y el manejo de redes sociales y un canal de YouTube sobre drones. Estilo de portafolio creativo con fondo crema, acentos naranja, animaciones y modo oscuro.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Phudu:wght@300;400;500;600;700;800;900&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+      body{font-size:16px}
+      a:focus-visible,button:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+      .hdesc{font-size:1rem;max-width:520px}
+      .hname{font-size:clamp(3rem,7vw,6.4rem)}
+      .soa{width:44px;height:44px;font-size:1rem}
+      .hblob img{scale:1}
+      .abimg{height:520px}
+      .sktab{min-height:44px}
+      .skpanel.on{gap:14px}
+      .skitem{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;transition:border-color .2s,transform .2s}
+      .skitem:hover{border-color:var(--ac);transform:translateY(-3px)}
+      .skico{flex:none;width:44px;height:44px;border-radius:12px;background:rgba(var(--ac2),.1);color:var(--ac);display:flex;align-items:center;justify-content:center;font-size:1.15rem}
+      .skitem b{display:block;font-size:.98rem;line-height:1.3;margin-bottom:2px}
+      .skitem span{display:block;font-size:.86rem;color:var(--text2);line-height:1.5}
+      .chip{font-size:.84rem}
+      .tlp{font-size:.92rem}
+      .tlp li{margin-bottom:4px}
+      .tlp ul{padding-left:18px;margin:0}
+      .pfcat,.tlyr{font-size:.74rem}
+      .pftag{font-size:.74rem}
+      .pfbtn{min-height:40px}
+      .pmlinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+      .pmlinks a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:100px;border:1.5px solid var(--border);font-weight:600;font-size:.88rem}
+      .pmlinks a:hover{border-color:var(--ac);color:var(--ac)}
+      .svdesc{font-size:.92rem}
+      .socard{background:var(--dark);color:#fff;border-radius:var(--r);padding:34px;height:100%;position:relative;overflow:hidden}
+      [data-theme=dark] .socard{background:#0f0f1a;border:1px solid var(--border)}
+      .socard h3{color:#fff;font-size:1.7rem;margin-bottom:6px}
+      .socard p{color:rgba(255,255,255,.7);font-size:.95rem;margin-bottom:22px}
+      .sobanner{display:block;width:100%;border-radius:12px;margin-bottom:20px;border:1px solid rgba(255,255,255,.12)}
+      .solink{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);margin-bottom:10px;transition:all .2s}
+      .solink:hover{background:var(--ac);border-color:var(--ac);color:#fff}
+      .solink i{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;background:rgba(255,255,255,.1);flex:none}
+      .solink b{display:block;font-size:1rem}
+      .solink small{display:block;color:rgba(255,255,255,.6);font-size:.82rem}
+      .solink .fa-arrow-up-right-from-square{width:auto;height:auto;background:none;margin-left:auto;font-size:.85rem;opacity:.6}
+      .ctemail{overflow-wrap:anywhere}
+      .cpbtn{margin-left:auto;min-height:40px;padding:0 14px;border-radius:100px;border:1.5px solid var(--border);background:transparent;color:var(--text2);font:600 .8rem 'Instrument Sans',sans-serif;cursor:pointer;white-space:nowrap}
+      .cpbtn:hover{border-color:var(--ac);color:var(--ac)}
+      .ftsoc a{width:40px;height:40px}
+      .pmimg{height:auto;aspect-ratio:640/340}
+      .vpbox{background:#0b1d17;aspect-ratio:1280/500}
+      .dibox{background:#0f1726;aspect-ratio:1280/420}
+      .vpbox img,.dibox img{object-fit:contain}
+      .modal-body .pmimg[src$=".jpg"]{aspect-ratio:auto}
+      .pmgal{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px}
+      .pmgal img{width:100%;border-radius:10px;display:block;border:1px solid var(--border)}
+      .pmgal.wide{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+      .pmgal figure{margin:0}
+      .pmgal figcaption{font-size:.82rem;color:var(--text2);margin-top:6px;font-weight:600}
+      .difeat{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:14px}
+      .difeat div{background:var(--bg2);border:1px solid var(--border);border-radius:14px;padding:14px 16px}
+      .difeat i{color:var(--ac);margin-right:8px}
+      .difeat b{font-size:.95rem}
+      .difeat span{display:block;font-size:.86rem;color:var(--text2);margin-top:4px;line-height:1.55}
+      .btn-close{background:var(--bg3) var(--bs-btn-close-bg) center/12px no-repeat;width:36px;height:36px}
+      .ftcopy{color:rgba(255,255,255,.5);font-size:.84rem}
+      @media(max-width:991px){
+        .hzone{display:block;margin-top:56px}
+        .hblob{max-width:280px}
+        .hcard.c1{left:4%}.hcard.c2{right:4%}
+        #hero{padding-top:110px}
+      }
+      @media(max-width:575px){.abimg{height:380px}.socard{padding:24px}.cf,.sksb{padding:24px}}
+      @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+    </style>
+  </head>
+
+  <body>
+
+    <div class="noise"></div>
+    <div class="cO" id="cO"></div>
+    <div class="cI" id="cI"></div>
+
+    <!-- PRELOADER -->
+    <div id="pre">
+      <div class="pre-mark">DANIEL.</div>
+      <div class="pre-n" id="preN">0<em>%</em></div>
+      <div class="pre-sub">Cargando portafolio</div>
+      <div class="pre-bar" id="preBar"></div>
+    </div>
+
+    <button id="btt" aria-label="Volver arriba"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- MOBILE MENU -->
+    <div id="mob">
+      <div class="mobx" id="mobX" role="button" aria-label="Cerrar menú"><i class="fas fa-times"></i></div>
+      <a href="#hero">Inicio</a><a href="#about">Sobre mí</a><a href="#skills">Habilidades</a>
+      <a href="#experience">Experiencia</a><a href="#portfolio">Proyectos</a>
+      <a href="#services">Servicios</a><a href="#contact">Contacto</a>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav id="nav">
+      <div class="nw">
+        <a href="#hero" class="nlogo">DANIEL<em>.</em></a>
+        <ul class="nlinks">
+          <li><a href="#about">Sobre mí</a></li>
+          <li><a href="#skills">Habilidades</a></li>
+          <li><a href="#experience">Experiencia</a></li>
+          <li><a href="#portfolio">Proyectos</a></li>
+          <li><a href="#services">Servicios</a></li>
+          <li><a href="#contact">Contacto</a></li>
+        </ul>
+        <div class="nright">
+          <button class="thbtn" id="thBtn" aria-label="Cambiar tema claro u oscuro"><i class="fas fa-sun" id="thIco"></i></button>
+          <a href="#contact" class="hirebtn">Contáctame <i class="fas fa-arrow-right"></i></a>
+          <div class="ham" id="hamBtn" role="button" aria-label="Abrir menú"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="hero">
+      <div class="orb o1" id="o1"></div>
+      <div class="orb o2" id="o2"></div>
+      <div class="orb o3" id="o3"></div>
+      <div class="hwm" id="hwm">DANIEL</div>
+      <div class="container position-relative" style="z-index:2">
+        <div class="row align-items-center">
+          <div class="col-lg-7">
+            <div class="avail"><span class="adot"></span>Santa Tecla, El Salvador</div>
+            <div class="hgreet">Hola, soy</div>
+            <h1 class="hname" id="hName">Daniel Recinos</h1>
+            <div class="hrole" id="hRole">Técnico en Sistemas y Desarrollo Web</div>
+            <p class="hdesc" id="hDesc">Más de cinco años en soporte técnico, redes y seguridad perimetral. Diseño y desarrollo sitios web con Laravel, creo contenido para redes sociales y trabajo a diario con herramientas de IA.</p>
+            <div class="hbtns" id="hBtns">
+              <a href="#portfolio" class="btd">Ver mis proyectos <i class="fas fa-arrow-right"></i></a>
+              <a href="#contact" class="bto"><i class="fas fa-envelope"></i> Contáctame</a>
+            </div>
+            <div class="hsocs" id="hSocs">
+              <a href="https://www.youtube.com/@DronesyFotogrametria" target="_blank" rel="noopener" class="soa" title="YouTube · Vuelo Preciso" aria-label="YouTube de Vuelo Preciso"><i class="fab fa-youtube"></i></a>
+              <a href="https://www.instagram.com/vuelo_preciso/" target="_blank" rel="noopener" class="soa" title="Instagram · @vuelo_preciso" aria-label="Instagram de Vuelo Preciso"><i class="fab fa-instagram"></i></a>
+              <a href="https://www.tiktok.com/@vuelo.preciso" target="_blank" rel="noopener" class="soa" title="TikTok · @vuelo.preciso" aria-label="TikTok de Vuelo Preciso"><i class="fab fa-tiktok"></i></a>
+              <a href="#contact" class="soa" title="Correo" aria-label="Correo"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-5 hzone">
+            <div class="hblob" id="hBlob">
+              <img src="img/foto.jpg" alt="Daniel Alexander Recinos Rivas">
+            </div>
+            <div class="hcard c1" id="hC1">
+              <div class="hcv" data-count="5" data-suf="+">5+</div>
+              <div class="hcl">Años en sistemas</div>
+            </div>
+            <div class="hcard c2" id="hC2">
+              <div class="hcv" data-count="2">2</div>
+              <div class="hcl">Sitios web en Laravel</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scrl">
+        <div class="scrlbar"></div>
+        <div class="scrltxt">Desliza</div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="mqsec" aria-hidden="true">
+      <div class="mqtrack">
+        <span class="mqit">Laravel <em>★</em></span><span class="mqit">Diseño web <em>★</em></span>
+        <span class="mqit">Palo Alto &amp; Fortinet <em>★</em></span><span class="mqit">Active Directory <em>★</em></span>
+        <span class="mqit">Illustrator <em>★</em></span><span class="mqit">Audition <em>★</em></span>
+        <span class="mqit">Redes sociales <em>★</em></span><span class="mqit">Claude · ChatGPT · Gemini <em>★</em></span>
+        <span class="mqit">Laravel <em>★</em></span><span class="mqit">Diseño web <em>★</em></span>
+        <span class="mqit">Palo Alto &amp; Fortinet <em>★</em></span><span class="mqit">Active Directory <em>★</em></span>
+        <span class="mqit">Illustrator <em>★</em></span><span class="mqit">Audition <em>★</em></span>
+        <span class="mqit">Redes sociales <em>★</em></span><span class="mqit">Claude · ChatGPT · Gemini <em>★</em></span>
+      </div>
+    </div>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about">
+      <div class="bgn" style="top:-30px;right:-26px">01</div>
+      <div class="container position-relative" style="z-index:1">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <div class="abwrap">
+              <img class="abimg" id="abImg" src="img/about.svg" alt="Ilustración de código, servidores y un dron">
+              <div class="abbadge">
+                <div class="abbn">5+</div>
+                <div class="abbl">Años en TI</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="abcnt">
+              <div class="stag">Sobre mí</div>
+              <h2 class="stitles">Sistemas, código<br>y <em>contenido</em> digital</h2>
+              <p class="abbio">Soy <strong>profesional de sistemas con más de cinco años de experiencia</strong> en soporte técnico, redes y seguridad perimetral (Palo Alto Networks y Fortinet), Active Directory y servidores de archivos.</p>
+              <p class="abbio">Diseño y desarrollo sitios web con Laravel, entre ellos los sitios de <strong>Sunrise</strong> y <strong>AE Next</strong>, y desarrollé <strong>Dynamic Island</strong>, una app de escritorio para Windows. También manejo las redes sociales y el canal de YouTube de <strong>Vuelo Preciso</strong>. Estudio Ingeniería en Sistemas y me oriento a resolver problemas, documentar procesos y aprender nuevas tecnologías.</p>
+              <div class="abdets">
+                <div>
+                  <div class="dlbl">Nombre</div>
+                  <div class="dval">Daniel Alexander Recinos Rivas</div>
+                </div>
+                <div>
+                  <div class="dlbl">Ubicación</div>
+                  <div class="dval">Santa Tecla, La Libertad</div>
+                </div>
+                <div>
+                  <div class="dlbl">Correo</div>
+                  <div class="dval">danielrivas009@gmail.com</div>
+                </div>
+                <div>
+                  <div class="dlbl">Teléfono</div>
+                  <div class="dval">+503 7803-6794</div>
+                </div>
+              </div>
+              <div class="abstats">
+                <div class="ast">
+                  <div class="astn counter" data-count="5" data-suf="+">5+</div>
+                  <div class="astl">Años de experiencia</div>
+                </div>
+                <div class="ast">
+                  <div class="astn counter" data-count="2">2</div>
+                  <div class="astl">Sitios web desarrollados</div>
+                </div>
+                <div class="ast">
+                  <div class="astn counter" data-count="3">3</div>
+                  <div class="astl">Redes de Vuelo Preciso</div>
+                </div>
+              </div>
+              <div class="d-flex gap-3 flex-wrap">
+                <a href="#contact" class="btd">Hablemos <i class="fas fa-arrow-right"></i></a>
+                <a href="#portfolio" class="bto"><i class="fas fa-layer-group"></i> Ver proyectos</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section id="skills">
+      <div class="bgn" style="top:-30px;left:-26px">02</div>
+      <div class="container position-relative" style="z-index:1">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-8">
+            <div class="stag">Habilidades y destrezas</div>
+            <h2 class="stitle" style="margin-bottom:32px">Lo que sé <em>hacer</em></h2>
+            <div class="sktabs" role="tablist">
+              <button class="sktab on" data-tab="web" role="tab" aria-selected="true">Desarrollo web</button>
+              <button class="sktab" data-tab="net" role="tab" aria-selected="false">Redes y servidores</button>
+              <button class="sktab" data-tab="design" role="tab" aria-selected="false">Diseño y multimedia</button>
+              <button class="sktab" data-tab="ai" role="tab" aria-selected="false">Herramientas de IA</button>
+            </div>
+
+            <div class="skpanel on" id="panel-web">
+              <div class="skitem"><div class="skico"><i class="fab fa-laravel"></i></div><div><b>Laravel y PHP</b><span>Sitios de Sunrise y AE Next</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fas fa-object-group"></i></div><div><b>Diseño de páginas web</b><span>Maquetado y experiencia de usuario</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fab fa-node-js"></i></div><div><b>Node.js y Express</b><span>APIs y servicios en JavaScript</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fas fa-code"></i></div><div><b>Next.js y TypeScript</b><span>Aplicaciones web modernas</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fas fa-database"></i></div><div><b>PostgreSQL, Prisma y Redis</b><span>Bases de datos y caché</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fas fa-bolt"></i></div><div><b>Supabase y WebSockets</b><span>Back-end y tiempo real</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fas fa-wind"></i></div><div><b>Tailwind CSS</b><span>Estilos y diseño responsivo</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fab fa-docker"></i></div><div><b>Docker</b><span>Contenedores y despliegue</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fab fa-windows"></i></div><div><b>Electron y PowerShell</b><span>Apps de escritorio para Windows (Dynamic Island)</span></div></div>
+            </div>
+
+            <div class="skpanel" id="panel-net">
+              <div class="skitem"><div class="skico"><i class="fas fa-shield-halved"></i></div><div><b>Palo Alto Networks</b><span>Seguridad perimetral</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fas fa-shield"></i></div><div><b>Fortinet</b><span>Seguridad perimetral</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fas fa-list-check"></i></div><div><b>Reglas de firewall</b><span>Configuración y administración de la red</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fas fa-network-wired"></i></div><div><b>Cableado estructurado</b><span>Infraestructura de red</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fas fa-video"></i></div><div><b>Cámaras de seguridad</b><span>Instalación y administración</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fas fa-sitemap"></i></div><div><b>Active Directory</b><span>Creación e integración con el firewall</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fas fa-server"></i></div><div><b>Servidores de archivos</b><span>Configuración y soporte</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fas fa-desktop"></i></div><div><b>Sistemas operativos</b><span>Instalación y mantenimiento</span></div></div>
+            </div>
+
+            <div class="skpanel" id="panel-design">
+              <div class="skitem"><div class="skico"><i class="fas fa-pen-nib"></i></div><div><b>Adobe Illustrator</b><span>Diseño gráfico vectorial</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fas fa-wave-square"></i></div><div><b>Adobe Audition</b><span>Edición de audio</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fab fa-figma"></i></div><div><b>Figma</b><span>Diseño de interfaces, conectado con Claude</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fas fa-palette"></i></div><div><b>Diseño gráfico</b><span>Piezas para web y redes sociales</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fas fa-film"></i></div><div><b>Audio y video</b><span>Producción de contenido</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fas fa-hashtag"></i></div><div><b>Redes sociales</b><span>YouTube, Instagram y TikTok de Vuelo Preciso</span></div></div>
+            </div>
+
+            <div class="skpanel" id="panel-ai">
+              <div class="skitem"><div class="skico"><i class="fas fa-wand-magic-sparkles"></i></div><div><b>Claude</b><span>Asistente de trabajo, conectado con Figma</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fas fa-comments"></i></div><div><b>ChatGPT</b><span>Guiones y videos para redes sociales</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fas fa-gem"></i></div><div><b>Gemini</b><span>Asistente de IA de Google</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fas fa-user-tie"></i></div><div><b>HeyGen</b><span>Videos con voz natural en español</span></div></div>
+              <div class="skitem"><div class="skico"><i class="fab fa-figma"></i></div><div><b>Figma + Claude</b><span>Diseño asistido por IA</span></div></div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="sksb">
+              <div class="sbttl">Soporte técnico</div>
+              <div class="chips"><span class="chip">Reparación de PC</span><span class="chip">Electrónica básica</span><span class="chip">Mantenimiento de equipos</span><span class="chip">Soporte a usuarios</span></div>
+              <hr style="border-color:var(--border);margin:18px 0">
+              <div class="sbttl">Ofimática</div>
+              <div class="chips"><span class="chip">Microsoft Office</span></div>
+              <hr style="border-color:var(--border);margin:18px 0">
+              <div class="sbttl">Cómo trabajo</div>
+              <div class="chips"><span class="chip">Resolución de problemas</span><span class="chip">Documentación de procesos</span><span class="chip">Aprendizaje continuo</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section id="experience">
+      <div class="bgn" style="bottom:0;right:-26px">03</div>
+      <div class="container position-relative" style="z-index:1">
+        <div class="row g-5">
+          <div class="col-12 mb-2">
+            <div class="stag">Trayectoria</div>
+            <h2 class="stitle">Experiencia y <em>formación</em></h2>
+          </div>
+          <div class="col-lg-7">
+            <div class="exlbl">Experiencia laboral</div>
+            <div class="tl">
+              <div class="tlit">
+                <div class="tldot"></div>
+                <div class="tlyr">Sep 2023 — Actualidad</div>
+                <div class="tlrole">Auxiliar de Sistemas</div>
+                <div class="tlco">Advanced Energy de El Salvador</div>
+                <div class="tlp"><ul>
+                  <li>Diseño y desarrollo de los sitios web de Sunrise y AE Next con Laravel.</li>
+                  <li>Soporte técnico a usuarios, mantenimiento de equipos e instalación de sistemas operativos.</li>
+                  <li>Configuración de reglas de firewall y apoyo en la administración de la red.</li>
+                </ul></div>
+              </div>
+              <div class="tlit">
+                <div class="tldot"></div>
+                <div class="tlyr">Jun 2021 — Sep 2023</div>
+                <div class="tlrole">Encargado de Sistemas</div>
+                <div class="tlco">HM Servicios Corporativos Integrados</div>
+                <div class="tlp"><ul>
+                  <li>Administración de la infraestructura de TI: red, cableado estructurado y cámaras de seguridad.</li>
+                  <li>Creación de Active Directory e integración con el firewall.</li>
+                  <li>Configuración de servidores para el manejo de archivos y soporte a usuarios.</li>
+                </ul></div>
+              </div>
+              <div class="tlit">
+                <div class="tldot"></div>
+                <div class="tlyr">Ago 2017 — Ago 2018</div>
+                <div class="tlrole">Soporte Técnico</div>
+                <div class="tlco">Consorcio Honles Manzano</div>
+                <div class="tlp"><ul><li>Mantenimiento y reparación de computadoras y soporte a usuarios.</li></ul></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="exlbl">Formación</div>
+            <div class="educard">
+              <div class="edudeg">Ingeniería en Sistemas</div>
+              <div class="edusch">Avanza / CETEC México</div>
+              <div class="eduyr">En curso</div>
+            </div>
+            <div class="educard">
+              <div class="edudeg">Bachillerato General</div>
+              <div class="edusch">Liceo Cristiano Reverendo Juan Bueno «Modelo»</div>
+            </div>
+            <div class="exlbl mt-4">Otra experiencia</div>
+            <div class="educard">
+              <div class="edudeg">Gestor de Cobros Telefónico</div>
+              <div class="edusch">Grupo Monge</div>
+              <div class="eduyr">2019 — 2020</div>
+            </div>
+            <div class="educard">
+              <div class="edudeg">Mensajero</div>
+              <div class="edusch">SOPESA</div>
+              <div class="eduyr">2018 — 2019</div>
+            </div>
+            <div class="educard">
+              <div class="edudeg">Ejecutivo de Ventas</div>
+              <div class="edusch">Trust Network S.A. de C.V.</div>
+              <div class="eduyr">2015 — 2017</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PORTFOLIO ===================== -->
+    <section id="portfolio">
+      <div class="bgn" style="top:-30px;left:-26px">04</div>
+      <div class="container position-relative" style="z-index:1">
+        <div class="row align-items-end mb-5">
+          <div class="col-lg-5">
+            <div class="stag">Proyectos</div>
+            <h2 class="stitle">Sitios web, apps y <em>redes</em></h2>
+          </div>
+          <div class="col-lg-7 d-flex align-items-lg-end flex-column gap-3">
+            <p class="sdesc text-lg-end">Sitios web y apps que he diseñado y desarrollado, y las redes sociales que manejo. Toca una tarjeta para ver el detalle.</p>
+            <div class="pffilter">
+              <button class="pfbtn on" data-pf="all">Todos</button>
+              <button class="pfbtn" data-pf="web">Sitios web</button>
+              <button class="pfbtn" data-pf="app">Apps</button>
+              <button class="pfbtn" data-pf="social">Redes sociales</button>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4" id="pfGrid">
+          <div class="col-12 pfi" data-cat="app">
+            <div class="pfcard" data-bs-toggle="modal" data-bs-target="#pm5" role="button" tabindex="0">
+              <div class="pfimgbox dibox"><img src="img/di-musica.jpg" alt="Captura de Dynamic Island para Windows mostrando la página de música">
+                <div class="pfov"></div>
+                <div class="pfxp"><i class="fas fa-expand-alt"></i></div>
+              </div>
+              <div class="pfbody">
+                <div class="pfcat">App de escritorio para Windows</div>
+                <h3 class="pfttl">Dynamic Island para Windows</h3>
+                <div class="pftags"><span class="pftag">Electron</span><span class="pftag">JavaScript</span><span class="pftag">PowerShell</span><span class="pftag">Windows 10 / 11</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 pfi" data-cat="web">
+            <div class="pfcard" data-bs-toggle="modal" data-bs-target="#pm1" role="button" tabindex="0">
+              <div class="pfimgbox" style="height:260px"><img src="img/sunrise.svg" alt="Ilustración del sitio web de Sunrise">
+                <div class="pfov"></div>
+                <div class="pfxp"><i class="fas fa-expand-alt"></i></div>
+              </div>
+              <div class="pfbody">
+                <div class="pfcat">Sitio web y catálogo</div>
+                <h3 class="pfttl">Sunrise</h3>
+                <div class="pftags"><span class="pftag">Laravel</span><span class="pftag">Diseño web</span><span class="pftag">Catálogo</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 pfi" data-cat="web">
+            <div class="pfcard" data-bs-toggle="modal" data-bs-target="#pm2" role="button" tabindex="0">
+              <div class="pfimgbox" style="height:260px"><img src="img/aenext.svg" alt="Ilustración del sitio web de AE Next">
+                <div class="pfov"></div>
+                <div class="pfxp"><i class="fas fa-expand-alt"></i></div>
+              </div>
+              <div class="pfbody">
+                <div class="pfcat">Sitio corporativo</div>
+                <h3 class="pfttl">AE Next</h3>
+                <div class="pftags"><span class="pftag">Laravel</span><span class="pftag">Diseño web</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 pfi" data-cat="social">
+            <div class="pfcard" data-bs-toggle="modal" data-bs-target="#pm3" role="button" tabindex="0">
+              <div class="pfimgbox vpbox"><img src="img/vuelo-youtube.jpg" alt="Portada del canal Vuelo Preciso y portadas de sus videos">
+                <div class="pfov"></div>
+                <div class="pfxp"><i class="fas fa-expand-alt"></i></div>
+              </div>
+              <div class="pfbody">
+                <div class="pfcat">Canal de YouTube</div>
+                <h3 class="pfttl">Vuelo Preciso · Drones y Fotogrametría</h3>
+                <div class="pftags"><span class="pftag">YouTube</span><span class="pftag">Shorts</span><span class="pftag">ChatGPT</span><span class="pftag">HeyGen</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 pfi" data-cat="social">
+            <div class="pfcard" data-bs-toggle="modal" data-bs-target="#pm4" role="button" tabindex="0">
+              <div class="pfimgbox vpbox"><img src="img/vuelo-redes.jpg" alt="Publicaciones de Vuelo Preciso en Instagram">
+                <div class="pfov"></div>
+                <div class="pfxp"><i class="fas fa-expand-alt"></i></div>
+              </div>
+              <div class="pfbody">
+                <div class="pfcat">Manejo de redes sociales</div>
+                <h3 class="pfttl">Vuelo Preciso en Instagram y TikTok</h3>
+                <div class="pftags"><span class="pftag">Instagram</span><span class="pftag">TikTok</span><span class="pftag">Reels</span><span class="pftag">Illustrator</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section id="services">
+      <div class="bgn" style="bottom:0;right:-26px">05</div>
+      <div class="container position-relative" style="z-index:1">
+        <div class="row align-items-end mb-5">
+          <div class="col-lg-6">
+            <div class="stag">Servicios</div>
+            <h2 class="stitle">En qué puedo <em>ayudarte</em></h2>
+          </div>
+          <div class="col-lg-6 d-flex align-items-end">
+            <p class="sdesc ms-lg-auto">De la infraestructura de red al sitio web y el contenido para redes: un solo perfil técnico y creativo.</p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="svcard">
+              <div class="svico"><i class="fas fa-code"></i></div>
+              <h3 class="svnm">Desarrollo web</h3>
+              <p class="svdesc">Sitios y catálogos con Laravel y PHP, aplicaciones con Node.js, Next.js y TypeScript, y apps de escritorio con Electron.</p>
+              <div class="svbgn">01</div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="svcard">
+              <div class="svico"><i class="fas fa-palette"></i></div>
+              <h3 class="svnm">Diseño web y gráfico</h3>
+              <p class="svdesc">Diseño de páginas web e interfaces en Figma, y piezas gráficas en Adobe Illustrator.</p>
+              <div class="svbgn">02</div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="svcard">
+              <div class="svico"><i class="fas fa-shield-halved"></i></div>
+              <h3 class="svnm">Redes y seguridad</h3>
+              <p class="svdesc">Reglas de firewall en Palo Alto y Fortinet, cableado estructurado y cámaras de seguridad.</p>
+              <div class="svbgn">03</div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="svcard">
+              <div class="svico"><i class="fas fa-screwdriver-wrench"></i></div>
+              <h3 class="svnm">Soporte técnico</h3>
+              <p class="svdesc">Mantenimiento y reparación de equipos, sistemas operativos, Active Directory y servidores de archivos.</p>
+              <div class="svbgn">04</div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="svcard">
+              <div class="svico"><i class="fas fa-hashtag"></i></div>
+              <h3 class="svnm">Redes sociales y video</h3>
+              <p class="svdesc">Manejo de cuentas de YouTube, Instagram y TikTok, con edición de audio en Adobe Audition.</p>
+              <div class="svbgn">05</div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="svcard">
+              <div class="svico"><i class="fas fa-wand-magic-sparkles"></i></div>
+              <h3 class="svnm">Trabajo con IA</h3>
+              <p class="svdesc">Uso de Claude, ChatGPT, Gemini y HeyGen para crear contenido, código y diseño, con Figma conectado a Claude.</p>
+              <div class="svbgn">06</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact">
+      <div class="bgn" style="top:-30px;left:-26px">06</div>
+      <div class="container position-relative" style="z-index:1">
+        <div class="row mb-5">
+          <div class="col-12 text-center">
+            <div class="stag" style="margin:0 auto 13px">Contacto</div>
+            <h2 class="stitle" style="font-size:clamp(2.6rem,6vw,5.2rem)">¿Tienes un proyecto en <em>mente?</em></h2>
+            <p class="sdesc mx-auto text-center">Escríbeme o llámame y conversemos sobre desarrollo web, soporte técnico, redes o contenido digital.</p>
+          </div>
+        </div>
+        <div class="row g-5 justify-content-center">
+          <div class="col-lg-6">
+            <a href="mailto:danielrivas009@gmail.com" class="ctemail">danielrivas009@gmail.com</a>
+            <div class="ctrow">
+              <div class="ctico"><i class="fas fa-envelope"></i></div>
+              <div>
+                <div class="ctlbl">Correo</div>
+                <div class="ctval">danielrivas009@gmail.com</div>
+              </div>
+              <button class="cpbtn" type="button" data-copy="danielrivas009@gmail.com"><i class="fas fa-copy"></i> Copiar</button>
+            </div>
+            <div class="ctrow">
+              <div class="ctico"><i class="fas fa-phone"></i></div>
+              <div>
+                <div class="ctlbl">Teléfono</div>
+                <div class="ctval"><a href="tel:+50378036794">+503 7803-6794</a></div>
+              </div>
+              <button class="cpbtn" type="button" data-copy="+503 7803-6794"><i class="fas fa-copy"></i> Copiar</button>
+            </div>
+            <div class="ctrow">
+              <div class="ctico"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <div class="ctlbl">Ubicación</div>
+                <div class="ctval">Santa Tecla, La Libertad, El Salvador</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="socard">
+              <img class="sobanner" src="img/vp/channel-banner.jpg" alt="Portada del canal Vuelo Preciso">
+              <h3>Vuelo Preciso</h3>
+              <p>Drones y fotogrametría. Sigue el contenido que produzco y publico.</p>
+              <a class="solink" href="https://www.youtube.com/@DronesyFotogrametria" target="_blank" rel="noopener"><i class="fab fa-youtube"></i><div><b>YouTube</b><small>@DronesyFotogrametria</small></div><i class="fas fa-arrow-up-right-from-square"></i></a>
+              <a class="solink" href="https://www.instagram.com/vuelo_preciso/" target="_blank" rel="noopener"><i class="fab fa-instagram"></i><div><b>Instagram</b><small>@vuelo_preciso</small></div><i class="fas fa-arrow-up-right-from-square"></i></a>
+              <a class="solink" href="https://www.tiktok.com/@vuelo.preciso" target="_blank" rel="noopener"><i class="fab fa-tiktok"></i><div><b>TikTok</b><small>@vuelo.preciso</small></div><i class="fas fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+      <div class="container">
+        <div class="fttop">
+          <div class="ftlogo">DANIEL<em>.</em></div>
+          <nav class="ftnav">
+            <a href="#about">Sobre mí</a><a href="#skills">Habilidades</a><a href="#portfolio">Proyectos</a><a href="#services">Servicios</a><a href="#contact">Contacto</a>
+          </nav>
+          <div class="ftsoc">
+            <a href="https://www.youtube.com/@DronesyFotogrametria" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.instagram.com/vuelo_preciso/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@vuelo.preciso" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="ftbot">
+          <div class="ftcopy">© 2026 <em>Daniel Alexander Recinos Rivas</em></div>
+          <div class="ftcopy">Santa Tecla, El Salvador</div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===================== PORTFOLIO MODALS ===================== -->
+    <div class="modal fade" id="pm1" tabindex="-1" aria-labelledby="pm1t">
+      <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="pm1t">Sunrise</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body"><img class="pmimg" src="img/sunrise.svg" alt="">
+            <div class="pmgrid">
+              <div><div class="pdlbl">Tipo</div><div class="pdval">Sitio web y catálogo</div></div>
+              <div><div class="pdlbl">Tecnología</div><div class="pdval">Laravel</div></div>
+              <div><div class="pdlbl">Rol</div><div class="pdval">Diseño y desarrollo</div></div>
+            </div>
+            <p style="color:var(--text2);line-height:1.82;font-size:.95rem">Sitio web y catálogo de productos para un distribuidor de equipos de energía solar, con marcas como Solis, Canadian Solar, Victron Energy, Pytes y más. Desarrollado como parte de mi trabajo en Advanced Energy de El Salvador.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="pm2" tabindex="-1" aria-labelledby="pm2t">
+      <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="pm2t">AE Next</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body"><img class="pmimg" src="img/aenext.svg" alt="">
+            <div class="pmgrid">
+              <div><div class="pdlbl">Tipo</div><div class="pdval">Sitio corporativo</div></div>
+              <div><div class="pdlbl">Tecnología</div><div class="pdval">Laravel</div></div>
+              <div><div class="pdlbl">Rol</div><div class="pdval">Diseño y desarrollo</div></div>
+            </div>
+            <p style="color:var(--text2);line-height:1.82;font-size:.95rem">Sitio web corporativo de la empresa, diseñado y desarrollado con Laravel.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="pm3" tabindex="-1" aria-labelledby="pm3t">
+      <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="pm3t">Vuelo Preciso · Canal de YouTube</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body"><img class="pmimg" src="img/vp/channel-banner.jpg" alt="Portada del canal de YouTube Vuelo Preciso">
+            <div class="pmgrid">
+              <div><div class="pdlbl">Tema</div><div class="pdval">Drones y fotogrametría</div></div>
+              <div><div class="pdlbl">Plataforma</div><div class="pdval">YouTube</div></div>
+              <div><div class="pdlbl">Herramientas</div><div class="pdval">ChatGPT, HeyGen</div></div>
+            </div>
+            <p style="color:var(--text2);line-height:1.82;font-size:.95rem">Canal propio sobre drones y fotogrametría. Me encargo de la identidad del canal, los guiones, la producción de videos y Shorts con apoyo de IA (ChatGPT y HeyGen, con voz natural en español) y la programación de las publicaciones.</p>
+            <div class="pdlbl mt-3 mb-2">Portadas de videos</div>
+            <div class="pmgal">
+              <img src="img/vp/historia-06-youtube.jpg" alt="Historia: Más en YouTube" loading="lazy">
+              <img src="img/vp/reel-01-portada.jpg" alt="Portada: 5 errores que deforman tu modelo 3D" loading="lazy">
+              <img src="img/vp/reel-02-portada.jpg" alt="Portada: ¿Una cámara térmica ve a través de las paredes?" loading="lazy">
+              <img src="img/vp/reel-03-portada.jpg" alt="Portada: 3 trucos para medir metal brillante" loading="lazy">
+              <img src="img/vp/reel-04-portada.jpg" alt="Portada: Traslape, cuánto deben repetirse tus fotos" loading="lazy">
+            </div>
+            <div class="pmlinks"><a href="https://www.youtube.com/@DronesyFotogrametria" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> Ver el canal</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="pm4" tabindex="-1" aria-labelledby="pm4t">
+      <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="pm4t">Vuelo Preciso · Instagram y TikTok</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body"><img class="pmimg" src="img/vuelo-redes.jpg" alt="Publicaciones de Vuelo Preciso en Instagram">
+            <div class="pmgrid">
+              <div><div class="pdlbl">Instagram</div><div class="pdval">@vuelo_preciso</div></div>
+              <div><div class="pdlbl">TikTok</div><div class="pdval">@vuelo.preciso</div></div>
+              <div><div class="pdlbl">Formato</div><div class="pdval">Reels, historias e imágenes</div></div>
+            </div>
+            <p style="color:var(--text2);line-height:1.82;font-size:.95rem">Creación y manejo de las cuentas de Vuelo Preciso en Instagram y TikTok: campañas con imágenes, reels e historias en los colores de la marca, y contenido coordinado con el canal de YouTube.</p>
+            <div class="pdlbl mt-3 mb-2">Publicaciones e historias</div>
+            <div class="pmgal">
+              <img src="img/vp/post-01-bienvenida.jpg" alt="Post: Drones, fotogrametría y termografía explicados fácil" loading="lazy">
+              <img src="img/vp/post-02-fotogrametria-1.jpg" alt="Carrusel: ¿Qué es la fotogrametría?" loading="lazy">
+              <img src="img/vp/post-03-mitos-termografia-1.jpg" alt="Carrusel: 3 mitos de la cámara térmica" loading="lazy">
+              <img src="img/vp/post-04-gsd.jpg" alt="Post: GSD, el tamaño real de un píxel" loading="lazy">
+              <img src="img/vp/post-05-checklist-1.jpg" alt="Carrusel: Checklist antes de volar" loading="lazy">
+              <img src="img/vp/historia-01-bienvenida.jpg" alt="Historia: Ya estamos en Instagram" loading="lazy">
+            </div>
+            <div class="pmlinks">
+              <a href="https://www.instagram.com/vuelo_preciso/" target="_blank" rel="noopener"><i class="fab fa-instagram"></i> Instagram</a>
+              <a href="https://www.tiktok.com/@vuelo.preciso" target="_blank" rel="noopener"><i class="fab fa-tiktok"></i> TikTok</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="pm5" tabindex="-1" aria-labelledby="pm5t">
+      <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="pm5t">Dynamic Island para Windows</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <div class="pmgrid">
+              <div><div class="pdlbl">Tipo</div><div class="pdval">App de escritorio</div></div>
+              <div><div class="pdlbl">Tecnología</div><div class="pdval">Electron, JavaScript, PowerShell</div></div>
+              <div><div class="pdlbl">Sistema</div><div class="pdval">Windows 10 y 11</div></div>
+            </div>
+            <p style="color:var(--text2);line-height:1.82;font-size:.95rem">Una "isla dinámica" estilo iPhone que vive en la parte superior de la pantalla de Windows. Contraída muestra batería, hora y ondas de audio; al pasar el mouse se expande en cuatro páginas. Funciona en español e inglés, se instala con un <strong>.exe</strong> sin pedir administrador y guarda todo en el propio equipo, sin cuentas ni servicios externos.</p>
+            <div class="difeat">
+              <div><i class="fas fa-music"></i><b>Música</b><span>Carátula, progreso, controles, volumen del sistema y letra sincronizada. Funciona con Spotify, YouTube, Apple Music y VLC.</span></div>
+              <div><i class="fas fa-droplet"></i><b>Recordatorio de agua</b><span>Meta diaria, botón Beber, medidor circular y avisos cada X minutos.</span></div>
+              <div><i class="fas fa-gauge-high"></i><b>Rendimiento</b><span>CPU, RAM, disco y GPU en vivo, con alerta ámbar y roja según el uso.</span></div>
+              <div><i class="fas fa-stopwatch"></i><b>Enfoque</b><span>Temporizador Pomodoro con cuenta regresiva en la isla contraída y avisos.</span></div>
+              <div><i class="fas fa-shield-halved"></i><b>Seguridad</b><span>Interfaz aislada (sandbox y CSP estricta), IPC validado, scripts verificados por SHA-256 y 20 pruebas de seguridad automáticas.</span></div>
+            </div>
+            <div class="pdlbl mt-4 mb-2">Capturas de muestra <span style="text-transform:none;letter-spacing:0;font-weight:500">· con datos de ejemplo</span></div>
+            <div class="pmgal wide">
+              <figure><img src="img/di-compacta.jpg" alt="Isla contraída con la cuenta regresiva de enfoque" loading="lazy"><figcaption>Contraída</figcaption></figure>
+              <figure><img src="img/di-musica.jpg" alt="Página de música" loading="lazy"><figcaption>Música</figcaption></figure>
+              <figure><img src="img/di-agua.jpg" alt="Página de recordatorio de agua" loading="lazy"><figcaption>Recordatorio de agua</figcaption></figure>
+              <figure><img src="img/di-rendimiento.jpg" alt="Página de rendimiento del equipo" loading="lazy"><figcaption>Rendimiento del equipo</figcaption></figure>
+              <figure><img src="img/di-enfoque.jpg" alt="Página de modo enfoque" loading="lazy"><figcaption>Modo enfoque</figcaption></figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SCRIPTS ===================== -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+      document.querySelectorAll('.pfcard[tabindex]').forEach(c => c.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); c.click(); }
+      }));
+    </script>
+  </body>
+
+</html>
