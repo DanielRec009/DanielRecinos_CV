@@ -55,6 +55,8 @@
       .ftsoc a{width:40px;height:40px}
       .pmimg{height:auto;aspect-ratio:640/340}
       .vpbox{background:#0b1d17;aspect-ratio:1280/500}
+      .shotbox{aspect-ratio:16/9;background:#111}
+      .shotbox img{object-fit:cover;object-position:top}
       .dibox{background:#0f1726;aspect-ratio:1280/420}
       .vpbox img,.dibox img{object-fit:contain}
       .modal-body .pmimg[src$=".jpg"]{aspect-ratio:auto}
@@ -428,7 +430,7 @@
           </div>
           <div class="col-lg-6 pfi" data-cat="web">
             <div class="pfcard" data-bs-toggle="modal" data-bs-target="#pm1" role="button" tabindex="0">
-              <div class="pfimgbox" style="height:260px"><img src="img/sunrise.svg" alt="Ilustración del sitio web de Sunrise">
+              <div class="pfimgbox shotbox"><img src="img/sunrise-inicio.jpg" alt="Captura de la página de inicio del sitio web de Sunrise">
                 <div class="pfov"></div>
                 <div class="pfxp"><i class="fas fa-expand-alt"></i></div>
               </div>
@@ -441,7 +443,7 @@
           </div>
           <div class="col-lg-6 pfi" data-cat="web">
             <div class="pfcard" data-bs-toggle="modal" data-bs-target="#pm2" role="button" tabindex="0">
-              <div class="pfimgbox" style="height:260px"><img src="img/aenext.svg" alt="Ilustración del sitio web de AE Next">
+              <div class="pfimgbox shotbox"><img src="img/aenext-inicio.jpg" alt="Captura de la página de inicio del sitio web de AE Next">
                 <div class="pfov"></div>
                 <div class="pfxp"><i class="fas fa-expand-alt"></i></div>
               </div>
@@ -628,13 +630,18 @@
           <div class="modal-header">
             <h5 class="modal-title" id="pm1t">Sunrise</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
           </div>
-          <div class="modal-body"><img class="pmimg" src="img/sunrise.svg" alt="">
+          <div class="modal-body"><img class="pmimg" src="img/sunrise-inicio.jpg" alt="Página de inicio del sitio de Sunrise">
             <div class="pmgrid">
               <div><div class="pdlbl">Tipo</div><div class="pdval">Sitio web y catálogo</div></div>
               <div><div class="pdlbl">Tecnología</div><div class="pdval">Laravel</div></div>
               <div><div class="pdlbl">Rol</div><div class="pdval">Diseño y desarrollo</div></div>
             </div>
             <p style="color:var(--text2);line-height:1.82;font-size:.95rem">Sitio web y catálogo de productos para un distribuidor de equipos de energía solar, con marcas como Solis, Canadian Solar, Victron Energy, Pytes y más. Desarrollado como parte de mi trabajo en Advanced Energy de El Salvador.</p>
+            <div class="pdlbl mt-3 mb-2">Capturas</div>
+            <div class="pmgal wide">
+              <figure><img src="img/sunrise-inicio.jpg" alt="Página de inicio de Sunrise" loading="lazy"><figcaption>Inicio</figcaption></figure>
+              <figure><img src="img/sunrise-catalogo.jpg" alt="Catálogo de productos de Sunrise" loading="lazy"><figcaption>Catálogo de productos</figcaption></figure>
+            </div>
           </div>
         </div>
       </div>
@@ -646,13 +653,19 @@
           <div class="modal-header">
             <h5 class="modal-title" id="pm2t">AE Next</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
           </div>
-          <div class="modal-body"><img class="pmimg" src="img/aenext.svg" alt="">
+          <div class="modal-body"><img class="pmimg" src="img/aenext-inicio.jpg" alt="Página de inicio del sitio de AE Next">
             <div class="pmgrid">
               <div><div class="pdlbl">Tipo</div><div class="pdval">Sitio corporativo</div></div>
               <div><div class="pdlbl">Tecnología</div><div class="pdval">Laravel</div></div>
               <div><div class="pdlbl">Rol</div><div class="pdval">Diseño y desarrollo</div></div>
             </div>
             <p style="color:var(--text2);line-height:1.82;font-size:.95rem">Sitio web corporativo de la empresa, diseñado y desarrollado con Laravel.</p>
+            <div class="pdlbl mt-3 mb-2">Capturas</div>
+            <div class="pmgal wide">
+              <figure><img src="img/aenext-inicio.jpg" alt="Página de inicio de AE Next" loading="lazy"><figcaption>Inicio</figcaption></figure>
+              <figure><img src="img/aenext-proyectos.jpg" alt="Página de proyectos de AE Next" loading="lazy"><figcaption>Proyectos</figcaption></figure>
+            </div>
+            <div class="pmlinks"><a href="https://www.aenext.com/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Visitar aenext.com</a></div>
           </div>
         </div>
       </div>
